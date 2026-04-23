@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Drift</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="game-frame" aria-label="Dodge the blocks game">
+      <div class="hud">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <div>
+            <p class="eyebrow">Local Mini-Game</p>
+            <h1>Neon Drift</h1>
+          </div>
+        </div>
+        <div class="scoreboard" aria-live="polite">
+          <span class="score-label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+      </div>
+
+      <div id="gameArea" class="game-area">
+        <div class="scanlines" aria-hidden="true"></div>
+        <div class="ambient ambient-a" aria-hidden="true"></div>
+        <div class="ambient ambient-b" aria-hidden="true"></div>
+
+        <div id="player" class="player" aria-hidden="true"></div>
+
+        <div id="overlay" class="overlay">
+          <div class="panel">
+            <p id="overlayKicker" class="panel-kicker">Arcade Survival</p>
+            <h2 id="overlayTitle">Neon Drift</h2>
+            <p id="overlayText" class="panel-text">
+              Dodge the falling blocks. Move with the left and right arrow keys or A and D.
+            </p>
+            <div class="panel-actions">
+              <span class="keycap">Space</span>
+              <span class="action-text">Start</span>
+            </div>
+            <p id="restartHint" class="restart-hint">Press Enter or Space to begin.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="controls">
+        <span><kbd>Left</kbd> / <kbd>A</kbd> Move left</span>
+        <span><kbd>Right</kbd> / <kbd>D</kbd> Move right</span>
+        <span><kbd>R</kbd> Restart after crash</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
